@@ -1,2 +1,99 @@
 # JS2D
-A Javascript-based 2D Game Engine
+### A 2D game engine built purely in javascript
+## Restrictions:
+- Must be pure Javascript only
+- Only rectangles, circles, lines, and text allowed to be rendered
+- No sound, no images
+- Timeframe:
+    - ~5 hours per week for 12 weeks
+## Features
+- Full Scene/Object/Component architecture
+- Full broad and narrow phase collision detection
+    - Hitresult objects for detailed reports
+- Rectangles and Circles have full physics support
+    - Forces based physics system, no rotational dynamics supported
+- Integrated Event System
+- Basic Level Editor
+- Letterboxing with explicit viewport size declarations
+- Full Input Handling
+- UI and Debug Drawing
+- Collision volumes
+- Advanced physics based movement component
+- Basic AI controller integrated with movement component
+
+## Goal Checklist
+Engine
+- [x] Engine Framework - w1
+- [x] Documentation - w1
+- [ ] Documentation Round 2
+- [x] Event System - w1
+- [x] Advanced Collision - w5
+  - [x] Advanced Vector functions - w2
+  - [x] Advanced collision functions - w2
+  - [x] Better advanced collision functions - w4
+  - [x] Narrow Phase - w3
+  - [x] Broad Phase - w3
+  - [x] Blocking vs non blocking - w4
+  - [x] Detection Box/Circle objects - w5
+    - [ ] redo as component
+  - [ ] Line trace detection
+- [x] Draw Rotation - w1
+- [ ] Physics System
+  - [x] Simple Physics - w4
+  - [ ] Rotational Dynamics
+- [x] Engine.changeScene() - w2
+- [x] Camera - w4
+- [x] Actor/Object Rework - w2
+- [x] Input update - w4
+- [x] Advanced movement component(walk, run, jump) - w4
+- [x] drawUI - w4
+  - [x] pop up message panel - w8
+  - [x] action context menu - w8
+  - [ ] clickable panels/ui focusing
+    - prevent clicks on focused UI from being processed by the game
+- [ ] pop up panels for simple puzzles
+- [ ] interactable hide/show ui panels
+- [x] draw debug - w5
+- [x] damage system - w6
+- [x] progress bar component - w6
+- [x] Letterboxing - w6
+- [x] Interaction Component and event - w6
+- [x] "AI"
+  - [x] move to point - w7
+  - [x] patrol - w8
+  - [x] pursue - w8
+  - [ ] mode switching/detection range
+- [ ] Gameplay ability system
+- [ ] simplify terrain situation
+  - [ ] just simple rects and circles with size fill and stroke as args
+  Game
+- [x] Health bars - w5
+- [x] Jump through platforms - w6
+- [x] Doors - w6
+  - [ ] "fog of war" behind unexplored doors
+- [x] Keys - w6
+- [ ] Inventory Component
+  - [x] Key inventory - w6
+  - [x] Item inventory - w8
+- [x] Level transition doors - w6
+- [x] Access Panels - w8
+- [x] Gun - w9
+  - [x] crosshair follows cursor - w9
+  - [x] gun rotates to aim at crosshair - w9
+  - [x] turret enemy that uses gun component - w9
+- [x] Track enemy positions, door statuses, item  status, etc when leaving/loading levels - w10
+- [x] track player data on level transition - w10
+- [x] elevator - w11
+- [ ] vending machine
+  - [ ] consumable items
+Editor
+- [x] UI - w6
+- [x] Asset upload - w6
+- [x] Level loading - w6
+- [x] Level saving - w6
+- [x] Actually pass arguments to constructors in editor - w6
+- [ ] Update objects when arguments are updated in editor
+- [x] Quality of life stuff
+  - [x] Grid lines - w6
+  - [x] snap to grid - w6
+  - [x] Convert rads to deg in editor - w6
